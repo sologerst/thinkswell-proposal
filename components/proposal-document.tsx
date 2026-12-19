@@ -580,6 +580,27 @@ export function ProposalDocument({ proposal }: { proposal: Proposal }) {
                   <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-off-white/60">
                     {proposal.investment.highlight.detail}
                   </p>
+                  {proposal.investment.highlight.extras &&
+                  proposal.investment.highlight.extras.length > 0 ? (
+                    <div className="mt-6">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-off-white/40">
+                        On top of the retainer
+                      </p>
+                      <ul className="mt-3 flex flex-wrap gap-2">
+                        {proposal.investment.highlight.extras.map((extra) => (
+                          <li
+                            key={extra.label}
+                            className="flex items-baseline gap-2 rounded-xl border border-gold/30 bg-gold/8 px-4 py-2 text-[13px] leading-snug text-off-white/70"
+                          >
+                            <span className="font-semibold whitespace-nowrap text-gold">
+                              {extra.amount}
+                            </span>
+                            {extra.label}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
                 </div>
                 {proposal.investment.highlight.secondary ? (
                   <div className="rounded-2xl border border-white/10 bg-background/40 p-5">
@@ -594,7 +615,25 @@ export function ProposalDocument({ proposal }: { proposal: Proposal }) {
               </div>
             </div>
           ) : null}
-          <div className="mt-10 overflow-hidden rounded-2xl border border-white/8">
+          <ul className="mt-10 grid gap-3 md:hidden">
+            {proposal.investment.models.map((model) => (
+              <li key={model.name} className="rounded-2xl border border-white/8 bg-card p-5">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3 className="font-medium text-off-white">{model.name}</h3>
+                  {model.amount ? (
+                    <p className="font-medium text-teal">{model.amount}</p>
+                  ) : null}
+                </div>
+                <p className="mt-2 text-[14px] leading-relaxed text-off-white/60">
+                  {model.bestFor}
+                </p>
+                <p className="mt-2 text-[13px] leading-relaxed text-off-white/45">
+                  {model.howWeScope}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-10 hidden overflow-hidden rounded-2xl border border-white/8 md:block">
             <table className="w-full text-left text-sm">
               <thead className="bg-card font-mono text-[10px] uppercase tracking-[0.16em] text-off-white/40">
                 <tr>
@@ -603,7 +642,7 @@ export function ProposalDocument({ proposal }: { proposal: Proposal }) {
                     <th className="px-5 py-3 font-medium">Amount</th>
                   ) : null}
                   <th className="px-5 py-3 font-medium">Best for</th>
-                  <th className="hidden px-5 py-3 font-medium md:table-cell">
+                  <th className="px-5 py-3 font-medium">
                     How we scope
                   </th>
                 </tr>
@@ -611,16 +650,16 @@ export function ProposalDocument({ proposal }: { proposal: Proposal }) {
               <tbody>
                 {proposal.investment.models.map((model) => (
                   <tr key={model.name} className="border-t border-white/8">
-                    <td className="px-5 py-4 font-medium text-off-white">
+                    <td className="px-5 py-4 font-medium whitespace-nowrap text-off-white">
                       {model.name}
                     </td>
                     {showAmounts ? (
-                      <td className="px-5 py-4 font-medium text-teal">
+                      <td className="px-5 py-4 font-medium whitespace-nowrap text-teal">
                         {model.amount}
                       </td>
                     ) : null}
                     <td className="px-5 py-4 text-off-white/55">{model.bestFor}</td>
-                    <td className="hidden px-5 py-4 text-off-white/55 md:table-cell">
+                    <td className="px-5 py-4 text-off-white/55">
                       {model.howWeScope}
                     </td>
                   </tr>

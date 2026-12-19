@@ -723,7 +723,334 @@ export const blackRiverEntertainment = createProposal({
   ),
 });
 
+export const carlyleGriffin = createProposal({
+  slug: "carlyle-griffin",
+  clientName: "Carlyle Griffin",
+  clientUrl: "https://carlyle-griffin.myshopify.com",
+  clientIndustry: "Americana singer-songwriter · Nashville",
+  summary:
+    "Social strategy, tour and show graphics, social design, content ideation, and engagement and trend support for Carlyle Griffin at $2,000 a month, built around Q1 new music and the lead single “Surprise Myself.”",
+  preparedFor: "Carlyle Griffin and Woods Management Co.",
+  preparedDate: "2026-12-19",
+  validUntil: "2027-01-18",
+  status: "draft",
+  heroEyebrow: "Artist partnership proposal",
+  heroTitle:
+    "A social and design partner for Carlyle Griffin, built around new music in Q1 and “Surprise Myself.”",
+  heroAccent: "Think smart.",
+  intro:
+    "“CHAOS / CONTROL” is out, Carlyle is on the road with Hunter Flynn, and new music lands in Q1, led by “Surprise Myself.” Thinkswell would sit as Carlyle's social and design partner at $2,000 a month: the social plan, the graphics for tour, shows, and the feed, a steady supply of content ideas, and help staying on top of engagement and trends. Carlyle stays the voice. We make it easier to show up well, every week.",
+  visual: {
+    stats: [
+      { value: "$2,000", label: "Monthly retainer" },
+      { value: "Q1 2027", label: "New music" },
+      { value: "5 services", label: "One team" },
+    ],
+    releases: {
+      label: "What we're building around",
+      items: [
+        { artist: "“Surprise Myself”", slate: "Lead single · Q1 2027" },
+        { artist: "New music", slate: "Q1 rollout after the single" },
+        { artist: "On the road", slate: "Hunter Flynn run + headline dates" },
+        { artist: "“CHAOS / CONTROL”", slate: "Latest release · keep it working" },
+      ],
+    },
+    modesConnector: "Every month",
+    modes: [
+      {
+        kicker: "Plan & ideas",
+        title: "Social strategy",
+        body: "A monthly plan, a calendar that follows the music and the shows, content ideas Carlyle can film on a phone, and a weekly read on trends worth jumping on.",
+      },
+      {
+        kicker: "Make & show up",
+        title: "Design & engagement",
+        body: "Tour, show, release, and social graphics in one look. Plus help in the comments and with fans on the weeks that matter most.",
+      },
+    ],
+  },
+  opportunity: {
+    title: "New music in Q1 is the moment to tighten how Carlyle shows up online.",
+    body: "Carlyle is a Nashville-based Americana singer-songwriter from Walterboro, South Carolina, with a sound pulled from church, theater, Motown, 70s folk rock, and Broadway. That is a lot of story to tell, and social is where most new fans will hear it first. “Surprise Myself” leads new music in Q1, which gives the feed a reason to build: a tease, a release week, and the weeks after where most singles go quiet. Support dates like the Hunter Flynn run put Carlyle in front of rooms full of people who don't know her yet, and every one of those nights should send someone to Instagram, Spotify, or the merch table. That is the job here: a plan, a look, a pipeline of ideas, and a second set of eyes on engagement, sized for an artist on the way up.",
+    bullets: [
+      "A social rollout for “Surprise Myself” and the Q1 music after it, with “CHAOS / CONTROL” still working in the background: tease, pre-save, release week, and the sustain weeks most singles skip.",
+      "One visual system across tour, support dates, headline shows, release, merch, and the feed, so every post looks like Carlyle and every new room becomes a follow.",
+      "Content ideas, trend picks, and engagement support every week, so the feed keeps moving and fans hear back without Carlyle living in the comments.",
+    ],
+  },
+  why: {
+    title: "Nashville music marketing, sized for an artist on the way up.",
+    body: "Thinkswell is a full-service marketing agency in Nashville built for entertainment brands. We keep a small roster on purpose, so Carlyle gets senior people making the plan and the graphics instead of a rotating junior bench.",
+    points: [
+      {
+        title: "Music is home turf.",
+        body: "Twenty-plus years marketing artists, tours, and live events in this town. We know how a single, a show calendar, and a merch store fit together.",
+      },
+      {
+        title: "Strategy and design in one place.",
+        body: "The person planning the rollout sits next to the person making the graphics. The feed and the tour poster come out looking like the same artist.",
+      },
+      {
+        title: "Built to work with Carlyle's team.",
+        body: "We work alongside Woods Management, the WME booking team, and anyone already making content. We don't replace them. We give them a plan and assets to work from.",
+      },
+    ],
+  },
+  approach: {
+    title: "One monthly rhythm, built around the music and the shows.",
+    body: "Each month starts with a plan and ends with a short readout. In between: graphics, ideas, trend picks, and engagement support. Release weeks and show weeks get more attention. Quiet weeks still get a plan so the feed doesn't disappear.",
+    steps: [
+      {
+        number: "01",
+        title: "Get the lay of the land.",
+        body: "Kickoff with Carlyle and Woods Management. Accounts, past posts that worked, how “CHAOS / CONTROL” landed, upcoming shows, the “Surprise Myself” date, assets, and the merch store. We leave with a calendar and one look for everything we make.",
+      },
+      {
+        number: "02",
+        title: "Build the kit.",
+        body: "Social strategy and content pillars. A visual system for the release, tour, shows, and merch. Templates so a new city or a sold-out show turns around the same day. A rollout plan for “Surprise Myself.”",
+      },
+      {
+        number: "03",
+        title: "Run it every month.",
+        body: "Monthly plan and calendar. Graphics on deadline. A weekly list of content ideas and trends worth trying. Engagement support on release and show weeks. A short readout and what we'd change next month.",
+      },
+    ],
+  },
+  scope: {
+    title: "What the $2,000 a month covers, named in full.",
+    body: "Five pieces of work, one team, one monthly retainer. Volumes below are the monthly baseline. Release weeks and heavy tour stretches can flex inside it, and we'll tell you before anything would go past it.",
+    items: [
+      {
+        title: "Social media strategy",
+        icon: "share",
+        included: true,
+        notes:
+          "The plan the rest of the work runs on. What Carlyle posts, where, how often, and why, built around the Q1 music and the show calendar.",
+        includes: [
+          "Platform plan for Instagram, Facebook, YouTube, and TikTok: what each one is for. TikTok isn't linked from the site yet, so we confirm whether it's active and build it in",
+          "Content pillars so the feed has a shape between releases: the songs and the stories behind them, live, the road, South Carolina roots and influences, merch",
+          "Monthly content calendar that follows the music, shows, and merch drops",
+          "Social rollout plan for “Surprise Myself”: tease, pre-save, release week, and weeks 2-6",
+          "Rollout plan for the rest of the Q1 music so each piece has its own moment",
+          "Profile clean-up: bios, links, highlights, pinned posts, link-in-bio destinations, and a TikTok link on the site if it's active",
+          "Plan for keeping “CHAOS / CONTROL” in the feed so the catalog keeps earning between drops",
+          "Posting times and frequency based on where Carlyle's audience actually is",
+          "Monthly strategy check-in with Carlyle and the team",
+        ],
+      },
+      {
+        title: "Tour & concert graphics",
+        icon: "ticket",
+        included: true,
+        notes:
+          "One look for the road, whether Carlyle is headlining or opening. Built as templates so a new date, a venue change, or a sold-out show goes out fast and still looks right.",
+        includes: [
+          "Tour or run admat with all dates, plus updated versions as dates are added on Seated",
+          "Support-date graphics with the headliner and venue tagged, like the Hunter Flynn run, so their audiences can find Carlyle",
+          "Per-show graphics: announce, on sale now, this week, tonight, and thank you",
+          "Low tickets and sold-out versions for each show",
+          "Sized for feed, Stories, Reels covers, Facebook events, and ticketing pages",
+          "Venue and promoter-ready files when they ask for artwork",
+          "Show recap templates for photo and video from the night",
+          "Merch table and QR signage when needed for shows",
+          "Print-ready poster files on request. Printing costs sit outside the retainer",
+        ],
+      },
+      {
+        title: "Social & release graphics",
+        icon: "palette",
+        included: true,
+        notes:
+          "The day-to-day design that keeps the feed looking like one artist. A monthly baseline of up to 20 finished graphics, plus the templates above.",
+        includes: [
+          "“Surprise Myself” launch kit: announce, pre-save, out now, and streaming link graphics",
+          "Cover art crops and adaptations for square, 4:5, 9:16, and Canvas",
+          "Lyric cards and quote graphics from the new music",
+          "Carousel posts for announcements, stories behind the songs, and recaps",
+          "Story frames, highlight covers, and YouTube thumbnails",
+          "Merch graphics for the tee, long sleeve, hat, sweatshirts, koozie, and new items, plus Laylo drop announcements",
+          "Text and caption overlays for Reels and TikToks Carlyle shoots",
+          "Editable templates so the team can turn around simple posts without us",
+        ],
+      },
+      {
+        title: "Content ideation",
+        icon: "sparkles",
+        included: true,
+        notes:
+          "A steady stream of ideas that fit Carlyle, written so they can be filmed on a phone in a few minutes. We bring the ideas. Carlyle brings the face and the music.",
+        includes: [
+          "Monthly idea list of 12-15 content concepts tied to the calendar",
+          "Hooks and first-three-seconds openers for short-form video",
+          "Simple shot lists Carlyle can film on a phone, on the road, or at a show",
+          "Release-week content plan for “Surprise Myself” and each Q1 drop",
+          "Show-day content ideas: soundcheck, crowd, meet and greet, merch table, and the drive between cities",
+          "Story-behind-the-song ideas that lean on Carlyle's songwriting, which is what Americana fans come for",
+          "Ideas for using a song snippet before release to test which part lands",
+          "Captions and copy drafts in Carlyle's voice, ready to edit",
+          "Fan participation ideas: duets, stitches, sound challenges, covers",
+        ],
+      },
+      {
+        title: "Engagement & trend monitoring",
+        icon: "radar",
+        included: true,
+        notes:
+          "Help staying on top of fans and the feed. Engagement support on the weeks that matter, plus a weekly read on trends worth jumping on. Carlyle stays the voice. We help keep up.",
+        includes: [
+          "Weekly trend report: sounds, formats, and memes that fit an Americana songwriter, plus what to skip",
+          "Same-week ideas when a trend fits, with a hook and a shot list",
+          "Comment replies and fan engagement in release weeks and show weeks",
+          "Two engagement passes a week the rest of the month: comments, mentions, tags",
+          "Outbound engagement with fans, peers, venues, and accounts that matter",
+          "Watch for fan-made content and UGC worth sharing or reposting",
+          "Flag anything that needs Carlyle personally, like DMs from press, venues, or brands",
+          "Reply and voice guide so anyone on the team answers the same way",
+        ],
+      },
+      {
+        title: "Monthly rhythm & reporting",
+        icon: "chart",
+        included: true,
+        notes:
+          "How the work runs. One Thinkswell owner, a monthly plan, and a readout that says what worked and what we'll change.",
+        includes: [
+          "One Thinkswell owner on the account",
+          "Monthly planning call with Carlyle and the team",
+          "Shared calendar and an asset folder everyone can find",
+          "Text or email for quick calls during release and show weeks",
+          "Monthly readout: follower growth, reach, engagement, top posts, and what drove saves and streams where we can see it",
+          "Recap after “Surprise Myself” release week with what to change before the next drop",
+          "Next month's plan before the current month ends",
+        ],
+      },
+      {
+        title: "Paid social campaigns",
+        icon: "megaphone",
+        included: false,
+        notes:
+          "Not in this retainer. We can make the graphics and suggest which posts are worth boosting. Running ad accounts, targeting, and spend is a separate add-on when Carlyle is ready.",
+        includes: [
+          "Ad account and pixel setup on Meta and TikTok",
+          "Release and show campaigns with targeting by city and listener",
+          "Creative testing and budget pacing",
+          "Ad spend sits with Carlyle and is never marked up",
+        ],
+      },
+      {
+        title: "Daily community management & video production",
+        icon: "users",
+        included: false,
+        notes:
+          "Not in this retainer. Engagement support is in. Daily DM and inbox management, posting on Carlyle's behalf every day, photo shoots, and video editing beyond simple text overlays can be added if needed.",
+        includes: [
+          "Daily posting, inbox, and DM management",
+          "Photo shoots and show photography",
+          "Music video, visualizer, and long-form video editing",
+          "Short-form video editing for Reels and TikTok at volume",
+          "Website or store redesign",
+        ],
+      },
+    ],
+  },
+  timeline: {
+    title: "From kickoff to “Surprise Myself” and the rest of Q1.",
+    body: "Exact dates move with the release and the show calendar. This assumes a January start and a Q1 date for “Surprise Myself” that we lock at kickoff.",
+    phases: [
+      {
+        name: "Kickoff · Get the lay of the land",
+        window: "Weeks 1-2",
+        detail:
+          "Meet Carlyle and Woods Management. Account access, what's worked before, how “CHAOS / CONTROL” performed, upcoming shows, release date and assets for “Surprise Myself,” and the merch store. Leave with a calendar and owners.",
+      },
+      {
+        name: "Build the kit",
+        window: "Weeks 2-4",
+        detail:
+          "Social strategy and pillars. Visual system and templates for release, tour, shows, and merch. Profile clean-up. Written rollout plan for “Surprise Myself.” First content ideas and trend report.",
+      },
+      {
+        name: "“Surprise Myself” rollout",
+        window: "Q1 2027",
+        detail:
+          "Tease, pre-save, release week, and weeks 2-6 of sustain. Launch kit and lyric cards live. Release-week engagement support. Recap after release week and adjustments before the next drop.",
+      },
+      {
+        name: "Q1 new music and the road",
+        window: "Balance of Q1 and ongoing",
+        detail:
+          "Rollout for the rest of the Q1 music. Tour and show graphics as dates go up. Monthly plan, ideas, trend picks, engagement passes, and a readout every month.",
+      },
+    ],
+  },
+  investment: {
+    title: "One monthly retainer for strategy, design, ideas, and engagement.",
+    body: "$2,000 a month covers social strategy, tour and concert graphics, social and release graphics, content ideation, and engagement and trend support, plus the monthly plan and readout. Ad spend, printing, photography, and video production sit outside the retainer.",
+    highlight: {
+      label: "Proposed retainer",
+      amount: "$2,000",
+      cadence: "per month",
+      detail:
+        "Social strategy, tour and concert graphics, social and release graphics (up to 20 a month plus templates), content ideation, and engagement and trend monitoring. Proposed through Q1 2027 and the “Surprise Myself” rollout, then month to month.",
+      secondary: { amount: "$6,000", label: "Q1 total" },
+    },
+    models: [
+      {
+        name: "Monthly retainer",
+        amount: "$2,000",
+        bestFor: "Social, design, ideas, and engagement around Q1 music and the show calendar",
+        howWeScope:
+          "Social strategy, tour and concert graphics, social and release graphics, content ideation, engagement and trend monitoring, and a monthly readout. Three-month starting term through the Q1 rollout, then month to month.",
+      },
+      {
+        name: "Add-ons",
+        amount: "Quoted as needed",
+        bestFor: "Paid social, daily community management, video editing, photo shoots",
+        howWeScope:
+          "Scoped per project or added to the retainer when Carlyle is ready. Nothing added without a yes first.",
+      },
+      {
+        name: "Pass-through",
+        amount: "At cost",
+        bestFor: "Ad spend, printing, photographers, videographers",
+        howWeScope:
+          "Sits with Carlyle. We recommend and brief. We don't mark it up.",
+      },
+    ],
+    note: "Proposed retainer: $2,000 per month, billed monthly in advance, with a three-month starting term covering the Q1 2027 rollout of “Surprise Myself” ($6,000), then month to month with 30 days' notice. Includes up to 20 finished social graphics a month plus tour, show, and release templates. Ad spend, printing, photography, video production, and daily DM and inbox management are not included.",
+  },
+  success: {
+    title: "We measure whether the feed got better and the music got heard.",
+    body: "A few numbers Carlyle can look at every month. The rest is noise.",
+    metrics: [
+      "“Surprise Myself” has a full rollout plan and launch kit before the tease starts",
+      "Every show has graphics out on time: announce, on sale, this week, tonight, thank you",
+      "The feed posts on plan, including the quiet weeks between releases",
+      "Follower growth, reach, and engagement rate moving month over month",
+      "Pre-saves, saves, and streams on “Surprise Myself” where we can see them",
+      "Fans hearing back in release and show weeks",
+      "Merch and Laylo drop posts driving store visits and signups",
+      "Support dates turning into new followers in each city",
+    ],
+  },
+  nextSteps: {
+    title: "If this feels right, here's how we start.",
+    body: "We respond within one business day. No spam.",
+    steps: [
+      "Share the “Surprise Myself” release date, the Q1 music plan, and the show calendar from WME.",
+      "Confirm the $2,000 monthly retainer, a start date, and who at Woods Management we work with day to day.",
+      "Get us access to the social accounts and any existing artwork, photos, and fonts.",
+      "Kickoff in January. The “Surprise Myself” rollout plan comes first.",
+    ],
+  },
+  sections: DEFAULT_SECTIONS.map((section) =>
+    section.id === "investment" ? { ...section, title: "Budget" } : section,
+  ),
+});
+
 export const proposals: Proposal[] = [
+  carlyleGriffin,
   blackRiverEntertainment,
   thinkswellPartnership,
 ];

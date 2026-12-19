@@ -77,6 +77,8 @@ export type InvestmentHighlight = {
   cadence: string;
   detail: string;
   secondary?: { amount: string; label: string };
+  /** Costs billed on top of the headline amount, shown under it. */
+  extras?: { amount: string; label: string }[];
 };
 
 export type Proposal = {
@@ -760,7 +762,7 @@ export const carlyleGriffin = createProposal({
       {
         kicker: "Plan & ideas",
         title: "Social strategy",
-        body: "A monthly plan, a calendar that follows the music and the shows, content ideas Carlyle can film on a phone, and a weekly read on trends worth jumping on.",
+        body: "A monthly plan, a calendar that follows the music and the shows, 10-15 content ideas a month Carlyle can film on a phone, and a weekly read on trends worth jumping on.",
       },
       {
         kicker: "Make & show up",
@@ -813,7 +815,7 @@ export const carlyleGriffin = createProposal({
       {
         number: "03",
         title: "Run it every month.",
-        body: "Monthly plan and calendar. Graphics on deadline. A weekly list of content ideas and trends worth trying. Engagement support on release and show weeks. A short readout and what we'd change next month.",
+        body: "Monthly plan and calendar. Graphics on deadline. 10-15 content ideas a month and a weekly list of trends worth trying. Engagement support on release and show weeks. A short readout and what we'd change next month.",
       },
     ],
   },
@@ -828,12 +830,12 @@ export const carlyleGriffin = createProposal({
         notes:
           "The plan the rest of the work runs on. What Carlyle posts, where, how often, and why, built around the Q1 music and the show calendar.",
         includes: [
-          "Platform plan for Instagram, Facebook, YouTube, and TikTok: what each one is for. TikTok isn't linked from the site yet, so we confirm whether it's active and build it in",
+          "Platform plan for Instagram, TikTok, Facebook, and YouTube: what each one is for and how often it posts",
           "Content pillars so the feed has a shape between releases: the songs and the stories behind them, live, the road, South Carolina roots and influences, merch",
           "Monthly content calendar that follows the music, shows, and merch drops",
           "Social rollout plan for “Surprise Myself”: tease, pre-save, release week, and weeks 2-6",
           "Rollout plan for the rest of the Q1 music so each piece has its own moment",
-          "Profile clean-up: bios, links, highlights, pinned posts, link-in-bio destinations, and a TikTok link on the site if it's active",
+          "Profile clean-up: bios, links, highlights, pinned posts, link-in-bio destinations, and a TikTok link added to the website",
           "Plan for keeping “CHAOS / CONTROL” in the feed so the catalog keeps earning between drops",
           "Posting times and frequency based on where Carlyle's audience actually is",
           "Monthly strategy check-in with Carlyle and the team",
@@ -879,9 +881,9 @@ export const carlyleGriffin = createProposal({
         icon: "sparkles",
         included: true,
         notes:
-          "A steady stream of ideas that fit Carlyle, written so they can be filmed on a phone in a few minutes. We bring the ideas. Carlyle brings the face and the music.",
+          "10-15 ideas a month that fit Carlyle, written so they can be filmed on a phone in a few minutes. We bring the ideas. Carlyle brings the face and the music.",
         includes: [
-          "Monthly idea list of 12-15 content concepts tied to the calendar",
+          "10-15 content ideas a month, tied to the calendar",
           "Hooks and first-three-seconds openers for short-form video",
           "Simple shot lists Carlyle can film on a phone, on the road, or at a show",
           "Release-week content plan for “Surprise Myself” and each Q1 drop",
@@ -926,16 +928,19 @@ export const carlyleGriffin = createProposal({
         ],
       },
       {
-        title: "Paid social campaigns",
+        title: "Ad management",
         icon: "megaphone",
         included: false,
         notes:
-          "Not in this retainer. We can make the graphics and suggest which posts are worth boosting. Running ad accounts, targeting, and spend is a separate add-on when Carlyle is ready.",
+          "Available on top of the retainer. Ad management is 15% of ad spend. Carlyle sets the monthly ad budget, and both the spend and the 15% fee are billed on top of the $2,000 retainer.",
         includes: [
           "Ad account and pixel setup on Meta and TikTok",
-          "Release and show campaigns with targeting by city and listener",
-          "Creative testing and budget pacing",
-          "Ad spend sits with Carlyle and is never marked up",
+          "Pre-save and streaming campaigns for “Surprise Myself” and the Q1 music",
+          "Show and ticket campaigns targeted by city around each date",
+          "Boosting the posts that are already working",
+          "Creative testing and budget pacing against the plan",
+          "Monthly spend and results report",
+          "Fee: 15% of ad spend. Ad spend is billed at cost",
         ],
       },
       {
@@ -943,7 +948,7 @@ export const carlyleGriffin = createProposal({
         icon: "users",
         included: false,
         notes:
-          "Not in this retainer. Engagement support is in. Daily DM and inbox management, posting on Carlyle's behalf every day, photo shoots, and video editing beyond simple text overlays can be added if needed.",
+          "Not in this retainer. Engagement support is in. Daily DM and inbox management, posting on Carlyle's behalf every day, photo shoots, and video editing beyond simple text overlays can be quoted if needed.",
         includes: [
           "Daily posting, inbox, and DM management",
           "Photo shoots and show photography",
@@ -986,14 +991,18 @@ export const carlyleGriffin = createProposal({
   },
   investment: {
     title: "One monthly retainer for strategy, design, ideas, and engagement.",
-    body: "$2,000 a month covers social strategy, tour and concert graphics, social and release graphics, content ideation, and engagement and trend support, plus the monthly plan and readout. Ad spend, printing, photography, and video production sit outside the retainer.",
+    body: "$2,000 a month covers social strategy, tour and concert graphics, social and release graphics, content ideation, and engagement and trend support, plus the monthly plan and readout. Ad management is available at 15% of ad spend. Ad spend and that fee are billed on top of the retainer. Printing, photography, and video production sit outside it too.",
     highlight: {
       label: "Proposed retainer",
       amount: "$2,000",
       cadence: "per month",
       detail:
         "Social strategy, tour and concert graphics, social and release graphics (up to 20 a month plus templates), content ideation, and engagement and trend monitoring. Proposed through Q1 2027 and the “Surprise Myself” rollout, then month to month.",
-      secondary: { amount: "$6,000", label: "Q1 total" },
+      secondary: { amount: "$6,000", label: "Q1 retainer total" },
+      extras: [
+        { amount: "+15%", label: "of ad spend for ad management, if added" },
+        { amount: "At cost", label: "ad spend itself, paid to the platforms" },
+      ],
     },
     models: [
       {
@@ -1004,21 +1013,28 @@ export const carlyleGriffin = createProposal({
           "Social strategy, tour and concert graphics, social and release graphics, content ideation, engagement and trend monitoring, and a monthly readout. Three-month starting term through the Q1 rollout, then month to month.",
       },
       {
-        name: "Add-ons",
-        amount: "Quoted as needed",
-        bestFor: "Paid social, daily community management, video editing, photo shoots",
+        name: "Ad management",
+        amount: "15% of ad spend",
+        bestFor: "Meta and TikTok campaigns for releases, shows, and merch",
         howWeScope:
-          "Scoped per project or added to the retainer when Carlyle is ready. Nothing added without a yes first.",
+          "On top of the retainer. Carlyle sets the monthly ad budget. We run it and bill 15% of spend as the management fee. For example, $1,000 in ad spend adds a $150 fee.",
       },
       {
-        name: "Pass-through",
+        name: "Ad spend",
         amount: "At cost",
-        bestFor: "Ad spend, printing, photographers, videographers",
+        bestFor: "The media budget itself on Meta and TikTok",
         howWeScope:
-          "Sits with Carlyle. We recommend and brief. We don't mark it up.",
+          "On top of the retainer and the management fee. Paid to the platforms at cost. No markup.",
+      },
+      {
+        name: "Other add-ons",
+        amount: "Quoted as needed",
+        bestFor: "Daily community management, video editing, photo shoots, printing",
+        howWeScope:
+          "Scoped per project when Carlyle needs it. Printing and outside crews are billed at cost. Nothing gets added without a yes first.",
       },
     ],
-    note: "Proposed retainer: $2,000 per month, billed monthly in advance, with a three-month starting term covering the Q1 2027 rollout of “Surprise Myself” ($6,000), then month to month with 30 days' notice. Includes up to 20 finished social graphics a month plus tour, show, and release templates. Ad spend, printing, photography, video production, and daily DM and inbox management are not included.",
+    note: "Proposed retainer: $2,000 per month, billed monthly in advance, with a three-month starting term covering the Q1 2027 rollout of “Surprise Myself” ($6,000), then month to month with 30 days' notice. Includes up to 20 finished social graphics a month plus tour, show, and release templates, and 10-15 content ideas a month. Ad management, if added, is 15% of ad spend. Ad spend and the management fee are billed on top of the retainer. Printing, photography, video production, and daily DM and inbox management are not included.",
   },
   success: {
     title: "We measure whether the feed got better and the music got heard.",
